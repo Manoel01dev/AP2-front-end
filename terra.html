@@ -1,76 +1,263 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Terra</title>
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <style>
+        body {
+            background-color: #f4f4f4;
+        }
+
+        /* Banner */
+        .banner img {
+            height: 500px;
+            object-fit: cover;
+        }
+
+        /* Card */
+        .card img {
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .card {
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.01);
+        }
+    </style>
 
 </head>
 
 <body>
+
+    <!-- NAVBAR -->
     <header>
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="#">PLANETAS</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+        <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">
+                    PLANETAS
+                </a>
+
+                <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+
                     <span class="navbar-toggler-icon"></span>
+
                 </button>
+
                 <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav">
+
+                    <ul class="navbar-nav me-auto">
+
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false">
-                                Planetas
+                            <a class="nav-link active"
+                                href="index.html">
+
+                                Inicio
+
                             </a>
+                        </li>
+
+                        <!-- DROPDOWN -->
+                        <li class="nav-item dropdown">
+
+                            <a class="nav-link dropdown-toggle"
+                                href="#"
+                                role="button"
+                                data-bs-toggle="dropdown">
+
+                                Planetas
+
+                            </a>
+
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="terra.html">Terra</a></li>
-                                <li><a class="dropdown-item" href="marte.html">Marte</a></li>
-                                <li><a class="dropdown-item" href="#">Venus</a></li>
-                                <li><a class="dropdown-item" href="#">Saturno</a></li>
-                                <li><a class="dropdown-item" href="#">Mercurio</a></li>
-                                <li><a class="dropdown-item" href="jupiter.html">Jupiter</a></li>
-                                <li><a class="dropdown-item" href="#">Netuno</a></li>
-                                <li><a class="dropdown-item" href="#">Urano</a></li>
+
+                                <li>
+                                    <a class="dropdown-item"
+                                        href="terra.html">
+
+                                        Terra
+
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item"
+                                        href="marte.html">
+
+                                        Marte
+
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item"
+                                        href="jupiter.html">
+
+                                        Júpiter
+
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item"
+                                        href="#">
+
+                                        Saturno
+
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item"
+                                        href="#">
+
+                                        Vênus
+
+                                    </a>
+                                </li>
+
                             </ul>
+
                         </li>
+
                         <li class="nav-item">
-                            <a class="nav-link" href="#">sobre</a>
+                            <a class="nav-link"
+                                href="#">
+
+                                Sobre
+
+                            </a>
                         </li>
-                        <li class="nav-item">
-                            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-                        </li>
+
                     </ul>
+
+                    <!-- LOGIN -->
+                    <a class="btn btn-primary"
+                        href="login.html">
+
+                        Login
+
+                    </a>
+
                 </div>
+
             </div>
+
         </nav>
+
     </header>
 
-    <div class="col-12x  md-4 col-lg-6">
-        <div class="card" style="width: 100%;">
-            <img src="terra.png" class="card-img-top" alt="terra">
-            <div class="card-body">
-                <h5 class="card-title">Terra</h5>
-                <p class="card-text"> Formado há cerca de 4,54 bilhões de anos, e o único conhecido a abrigar vida. Com
-                    cerca de 70% de sua superfície coberta por água (hidrosfera), é um planeta rochosos de alta
-                    densidade, composto por camadas internas (crosta, manto, núcleo) e protegido por uma atmosfera rica
-                    em nitrogênio e oxigênio.</p><br>
-                <p>Características Principais
-                    Distância e Órbita: Localiza-se a uma distância média de 150 milhões de quilômetros do Sol, na
-                    chamada "zona habitável", o que permite a existência de água em seus três estados (líquido, sólido e
-                    gasoso). <br>
-                    Composição e Dimensões: É o quinto maior planeta do Sistema Solar. Sua superfície é coberta por
-                    cerca de 70% de água e 30% de continentes. A atmosfera é rica em nitrogênio (78%) e oxigênio (21%).
-                    <br>
-                    Estrutura Interna: É dividida em três camadas principais: a crosta (camada externa e fina), o manto
-                    (composto por magma) e o núcleo (responsável pelo campo magnético do planeta). </p>
-                <a href="index.html" class="btn btn-primary">Pagina inicial</a>
+    <!-- BANNER -->
+    <section class="banner">
+
+        <img src="terra.png"
+            class="w-100"
+            alt="Terra">
+
+    </section>
+
+    <!-- CONTEÚDO -->
+    <main class="container mt-5 mb-5">
+
+        <div class="row justify-content-center">
+
+            <div class="col-12 col-lg-10">
+
+                <div class="card shadow border-0">
+
+                    <img src="terra.png"
+                        class="card-img-top"
+                        alt="Terra">
+
+                    <div class="card-body p-4">
+
+                        <h1 class="card-title mb-4">
+                            Terra
+                        </h1>
+
+                        <p class="card-text">
+
+                            A Terra é o terceiro planeta do Sistema Solar e o único conhecido por abrigar vida.
+                            Formada há cerca de 4,54 bilhões de anos, possui água em abundância e uma atmosfera rica
+                            em nitrogênio e oxigênio.
+
+                        </p>
+
+                        <p>
+
+                            Aproximadamente 70% da superfície terrestre é coberta por água,
+                            tornando possível a existência de diversos ecossistemas e formas de vida.
+
+                        </p>
+
+                        <h4 class="mt-4">
+                            Características Principais
+                        </h4>
+
+                        <ul class="mt-3">
+
+                            <li>
+                                Está localizada na zona habitável do Sistema Solar.
+                            </li>
+
+                            <li>
+                                Possui atmosfera rica em nitrogênio e oxigênio.
+                            </li>
+
+                            <li>
+                                Cerca de 70% da superfície é coberta por água.
+                            </li>
+
+                            <li>
+                                É dividida em crosta, manto e núcleo.
+                            </li>
+
+                            <li>
+                                Possui campo magnético que protege o planeta.
+                            </li>
+
+                        </ul>
+
+                        <a href="index.html"
+                            class="btn btn-primary mt-3">
+
+                            Página Inicial
+
+                        </a>
+
+                    </div>
+
+                </div>
+
             </div>
+
         </div>
-    </div>
+
+    </main>
+
+    <!-- SCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
+```
