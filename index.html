@@ -4,159 +4,289 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Planetas</title>
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f4f4f4;
+        }
+
+        /* Carousel */
+        .carousel-item img {
+            height: 500px;
+            object-fit: cover;
+        }
+
+        /* Cards */
+        .card img {
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .card {
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+        }
+    </style>
 </head>
 
 <body>
+
+    <!-- NAVBAR -->
     <header>
-        <nav class="navbar navbar-expand-lg bg-body-tertiary">
-               <!-- BOTÃO LOGIN -->
-    <li class="nav-item ms-2">
-    <a class="btn btn-primary" href="login.html">
-        Login
-    </a>
-</li>
-            <div class="container-fluid">
-                <a class="navbar-brand" href="#">PLANETAS</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
-                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+        <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+
+            <div class="container">
+
+                <a class="navbar-brand" href="#">
+                    PLANETAS
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+
                     <span class="navbar-toggler-icon"></span>
+
                 </button>
+
                 <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav">
+
+                    <ul class="navbar-nav me-auto">
+
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false">
-                                Planetas
+                            <a class="nav-link active" href="#">
+                                Inicio
                             </a>
+                        </li>
+
+                        <!-- DROPDOWN -->
+                        <li class="nav-item dropdown">
+
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+
+                                Planetas
+
+                            </a>
+
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="terra.html">Terra</a></li>
-                                <li><a class="dropdown-item" href="marte.html">Marte</a></li>
-                                <li><a class="dropdown-item" href="#">Venus</a></li>
-                                <li><a class="dropdown-item" href="#">Saturno</a></li>
-                                <li><a class="dropdown-item" href="#">Mercurio</a></li>
-                                <li><a class="dropdown-item" href="jupiter.html">jupiter</a></li>
-                                <li><a class="dropdown-item" href="#">Netuno</a></li>
-                                <li><a class="dropdown-item" href="#">Urano</a></li>
+
+                                <li>
+                                    <a class="dropdown-item" href="terra.html">
+                                        Terra
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item" href="marte.html">
+                                        Marte
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item" href="jupiter.html">
+                                        Júpiter
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        Saturno
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a class="dropdown-item" href="#">
+                                        Vênus
+                                    </a>
+                                </li>
+
                             </ul>
+
                         </li>
+
                         <li class="nav-item">
-                            <a class="nav-link" href="#">sobre</a>
+                            <a class="nav-link" href="#">
+                                Sobre
+                            </a>
                         </li>
-                        <li class="nav-item">
-                            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-                        </li>
+
                     </ul>
+
+                    <!-- BOTÃO LOGIN -->
+                    <a class="btn btn-primary" href="login.html">
+                        Login
+                    </a>
+
                 </div>
+
             </div>
+
         </nav>
+
     </header>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
+
+    <!-- CAROUSEL -->
+    <main>
+
+        <section id="carouselExampleIndicators" class="carousel slide container mt-4" data-bs-ride="carousel">
+
+            <!-- INDICADORES -->
+            <div class="carousel-indicators">
+
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active">
+                </button>
+
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1">
+                </button>
+
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2">
+                </button>
+
+            </div>
+
+            <!-- IMAGENS -->
+            <div class="carousel-inner rounded shadow">
+
+                <div class="carousel-item active">
+                    <img src="terra.png" class="d-block w-100" alt="Terra">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="marte.png" class="d-block w-100" alt="Marte">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="jupiter.png" class="d-block w-100" alt="Júpiter">
+                </div>
+
+            </div>
+
+            <!-- BOTÕES -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </section>
+
+        <!-- CARDS -->
+        <section class="container mt-5">
+            <div class="row">
+                <!-- TERRA -->
+                <div class="col-12 col-md-6 mb-4">
+                    <div class="card h-100 shadow">
+                        <img src="terra.png" class="card-img-top" alt="Terra">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                Terra
+                            </h5>
+                            <p class="card-text">
+                                A Terra é o terceiro planeta do Sistema Solar e o único conhecido por possuir vida.
+                                Possui água em grande quantidade e atmosfera rica em oxigênio.
+                            </p>
+                            <a href="terra.html" class="btn btn-primary">
+                                Saiba mais
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- MARTE -->
+                <div class="col-12 col-md-6 mb-4">
+                    <div class="card h-100 shadow">
+                        <img src="marte .png" class="card-img-top" alt="Marte">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                Marte
+                            </h5>
+                            <p class="card-text">
+                                Marte é conhecido como Planeta Vermelho devido ao óxido de ferro em sua superfície.
+                                Possui montanhas gigantes e sinais de água no passado.
+                            </p>
+                            <a href="marte.html" class="btn btn-primary">
+                                Saiba mais
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- JÚPITER -->
+                <div class="col-12 col-md-6 mb-4">
+
+                    <div class="card h-100 shadow">
+
+                        <img src="jupiter.png" class="card-img-top" alt="Júpiter">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Júpiter
+                            </h5>
+
+                            <p class="marte">
+                                Júpiter é o maior planeta do Sistema Solar. É um gigante gasoso famoso pela Grande
+                                Mancha Vermelha e por possuir dezenas de luas.
+                            </p>
+
+                            <a href="jupiter.html" class="btn btn-primary">
+
+                                Saiba mais
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- SATURNO -->
+                <div class="col-12 col-md-6 mb-4">
+
+                    <div class="card h-100 shadow">
+
+                        <img src="saturno.png" class="card-img-top" alt="Saturno">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Saturno
+                            </h5>
+
+                            <p class="card-text">
+                                Saturno é famoso pelos seus anéis e é o segundo maior planeta do Sistema Solar.
+                                É composto principalmente por hidrogênio e hélio.
+                            </p>
+
+                            <a href="#" class="btn btn-primary">
+
+                                Saiba mais
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- SCRIPT BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
 </body>
-<header>
-
-</header>
-<main>
-    <section id="carouselExampleIndicators" class="carousel slide w-75 mx-auto bg-dark">
-        <div class="carousel-indicators">
-            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
-                aria-current="true" aria-label="Slide 1"></button>
-            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
-                aria-label="Slide 2"></button>
-            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
-                aria-label="Slide 3"></button>
-        </div>
-        <div class="carousel-inner">
-            <div class="carousel-item active">
-                <img src="terra.png" class="d-block w-100" alt="Terra">
-            </div>
-            <div class="carousel-item">
-                <img src="marte .png" class="d-block w-100" alt="marte">
-            </div>
-            <div class="carousel-item">
-                <img src="jupiter.png" class="d-block w-100" alt="jupiter">
-            </div>
-        </div>
-        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
-            data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
-            data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Next</span>
-        </button>
-    </section>
-    <!-- cards -->
-    <section class="row">
-        <div class="col-12x  md-4 col-lg-6">
-            <div class="card" style="width: 100%;">
-                <img src="terra.png" class="card-img-top" alt="terra">
-                <div class="card-body">
-                    <h5 class="card-title">Terra</h5>
-                    <p class="card-text"> Formado há cerca de 4,54 bilhões de anos, e o único conhecido a abrigar vida.
-                        Com cerca de 70% de sua superfície coberta por água (hidrosfera), é um planeta rochosos de alta
-                        densidade, composto por camadas internas (crosta, manto, núcleo) e protegido por uma atmosfera
-                        rica em nitrogênio e oxigênio.</p>
-                    <a href="terra.html" class="btn btn-primary">Saiba mais</a>
-                </div>
-            </div>
-        </div>
-        <div class="col-12 md-4 col-lg-6">
-            <div class="card" style="width: 100%;">
-                <img src="marte .png" class="card-img-top" alt="marte">
-                <div class="card-body">
-                    <h5 class="card-title">marte</h5>
-                    <p class="card-text">Marte, o quarto planeta do Sistema Solar, é um mundo rochoso, frio e árido,
-                        conhecido como "Planeta Vermelho" devido ao óxido de ferro em sua superfície. Com metade do
-                        tamanho da Terra, possui atmosfera fina de dióxido de carbono, duas luas pequenas (Fobos e
-                        Deimos) e evidências de água no passado.
-                    </p>
-                    <a href="marte.html" class="btn btn-primary">Saiba mais</a>
-                </div>
-            </div>
-        </div>
-        <div class="col-12 md-4 col-lg-6">
-            <div class="card" style="width: 100%;">
-                <img src="jupiter.png" class="card-img-top" alt="terra">
-                <div class="card-body">
-                    <h5 class="card-title">Jupiter</h5>
-                    <p class="card-text">É o maior planeta do sistema sola , sendo um gigante gasoso composto
-                        principalmente de hidrogênio e hélio, sem superfície sólida definida. Com massa 2,5 vezes maior
-                        que todos os outros planetas juntos, possui rotação rápida, tempestades colossais como a Grande
-                        Mancha Vermelha, dezenas de luas e forte campo magnético.</p>
-                    <a href="jupiter.html" class="btn btn-primary">Saiba mais</a>
-                </div>
-            </div>
-        </div>
-        <div class="col-12 md-4 col-lg-6">
-            <div class="card" style="width: 100%;">
-                <img src="saturno.png" class="card-img-top" alt="saturno">
-                <div class="card-body">
-                    <h5 class="card-title">saturno</h5>
-                    <p class="card-text"> Caracteristicas : Saturno é o sexto planeta a partir do Sol e o segundo maior do Sistema Solar
-                        (atrás apenas de Júpiter), famoso por seu complexo sistema de anéis visíveis da Terra. É um
-                        gigante gasoso, composto principalmente de hidrogênio e hélio, sem superfície sólida definida,
-                        com densidade menor que a da água. <br></p>
-                    <a href="#" class="btn btn-primary">Go somewhere</a>
-                </div>
-            </div>
-        </div>
-        
-                </div>
-            </div>
-        </div>
-    </section>
-</main>
-
 
 </html>
